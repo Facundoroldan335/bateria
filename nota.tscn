@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://sj1o31y66722"]
+
+[ext_resource type="Script" uid="uid://bx2y7kncmdxv8" path="res://nota.gd" id="1_a6kns"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y0pk1"]
+size = Vector2(178, 60)
+
+[node name="Node2D" type="Node2D" unique_id=1395995414]
+
+[node name="Nota" type="Area2D" parent="." unique_id=369641972]
+script = ExtResource("1_a6kns")
+
+[node name="Sprite2D" type="Sprite2D" parent="Nota" unique_id=956749148]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Nota" unique_id=777670987]
+position = Vector2(220, 188)
+shape = SubResource("RectangleShape2D_y0pk1")
+
+[node name="ColorRect" type="ColorRect" parent="Nota" unique_id=353369975]
+offset_left = 134.0
+offset_top = 161.0
+offset_right = 310.0
+offset_bottom = 216.0

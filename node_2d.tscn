@@ -1,0 +1,175 @@
+[gd_scene format=3 uid="uid://veiw6wd1lgqm"]
+
+[ext_resource type="Texture2D" uid="uid://crnc71k88ftgi" path="res://assets/kenney/button/button_bean.png" id="1_epypp"]
+[ext_resource type="Script" uid="uid://dol3110k231f6" path="res://tecla_A.gd" id="2_4d7sh"]
+[ext_resource type="AudioStream" uid="uid://bh620ud0jc5p2" path="res://assets/kenney/audio/jingles_PIZZI00.ogg" id="3_q6r6c"]
+[ext_resource type="Script" uid="uid://b2xmqcbcb8fli" path="res://tecla_D.gd" id="4_ir8iy"]
+[ext_resource type="AudioStream" uid="uid://cs26ctplmsdc7" path="res://assets/kenney/audio/jingles_PIZZI04.ogg" id="4_kdubu"]
+[ext_resource type="AudioStream" uid="uid://djlo3umwu3y2h" path="res://assets/kenney/audio/jingles_PIZZI07.ogg" id="5_d21ai"]
+[ext_resource type="Script" uid="uid://br7xnrg2yfh2y" path="res://tecla_G.gd" id="6_hqns4"]
+[ext_resource type="AudioStream" uid="uid://cjumi7faovhmn" path="res://assets/kenney/audio/jingles_PIZZI16.ogg" id="6_rj586"]
+[ext_resource type="Script" uid="uid://cl2p13p7rkcrj" path="res://tecla_J.gd" id="8_x0ka3"]
+[ext_resource type="Script" uid="uid://b6vvet7jkk2ye" path="res://generador_notas.gd" id="10_ir8iy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8w0r3"]
+size = Vector2(63.512325, 44.618652)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h4t55"]
+size = Vector2(63.60736, 46.851395)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w7mgy"]
+size = Vector2(64, 46.27119)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4e15o"]
+size = Vector2(66.59895, 42.857117)
+
+[node name="Node2D" type="Node2D" unique_id=1801539998]
+
+[node name="ButtonBean" type="Sprite2D" parent="." unique_id=1294647472]
+position = Vector2(207.17188, 546.8906)
+scale = Vector2(2.7553709, 2.7566962)
+texture = ExtResource("1_epypp")
+
+[node name="Button" type="Button" parent="ButtonBean" unique_id=1386847674]
+anchors_preset = -1
+anchor_left = -0.09
+anchor_top = -0.040000003
+anchor_right = 1.0480001
+anchor_bottom = 1.0660001
+offset_left = -24.663536
+offset_top = -19.66566
+offset_right = -42.403625
+offset_bottom = -28.859333
+script = ExtResource("2_4d7sh")
+metadata/_edit_use_anchors_ = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="ButtonBean/Button" unique_id=1867033]
+stream = ExtResource("3_q6r6c")
+
+[node name="ZonaDeteccion" type="Area2D" parent="ButtonBean" unique_id=2138658954]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ButtonBean/ZonaDeteccion" unique_id=611431573]
+position = Vector2(0.11907959, -0.50445557)
+shape = SubResource("RectangleShape2D_8w0r3")
+
+[node name="ButtonBean4" type="Sprite2D" parent="." unique_id=1608740647]
+position = Vector2(1017.99994, 575)
+scale = Vector2(2.5468755, 2.5186017)
+texture = ExtResource("1_epypp")
+
+[node name="Button" type="Button" parent="ButtonBean4" unique_id=1379571571]
+anchors_preset = -1
+anchor_left = -0.09
+anchor_top = -0.040000003
+anchor_right = 1.0480001
+anchor_bottom = 1.0660001
+offset_left = -21.920975
+offset_top = -18.92295
+offset_right = -39.661064
+offset_bottom = -28.116623
+script = ExtResource("4_ir8iy")
+metadata/_edit_use_anchors_ = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="ButtonBean4/Button" unique_id=973271486]
+stream = ExtResource("4_kdubu")
+
+[node name="ZonaDeteccion" type="Area2D" parent="ButtonBean4" unique_id=1329124757]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ButtonBean4/ZonaDeteccion" unique_id=221377021]
+position = Vector2(-0.9815898, -2.7358906)
+scale = Vector2(1.0000005, 1)
+shape = SubResource("RectangleShape2D_h4t55")
+
+[node name="ButtonBean2" type="Sprite2D" parent="." unique_id=111512486]
+position = Vector2(478.5, 548)
+scale = Vector2(3.2031248, 2.8095233)
+texture = ExtResource("1_epypp")
+
+[node name="Button" type="Button" parent="ButtonBean2" unique_id=65428817]
+anchors_preset = -1
+anchor_left = -0.09
+anchor_top = 0.119863965
+anchor_right = 1.1120242
+anchor_bottom = 1.0660001
+offset_left = -23.692484
+offset_top = -18.741306
+offset_right = -41.43257
+offset_bottom = -27.585709
+script = ExtResource("6_hqns4")
+metadata/_edit_use_anchors_ = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="ButtonBean2/Button" unique_id=222484399]
+stream = ExtResource("5_d21ai")
+
+[node name="ZonaDeteccion" type="Area2D" parent="ButtonBean2" unique_id=1512772722]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ButtonBean2/ZonaDeteccion" unique_id=2037625180]
+position = Vector2(-1.5609741, 0.35591125)
+scale = Vector2(0.9999997, 1)
+shape = SubResource("RectangleShape2D_w7mgy")
+
+[node name="ButtonBean3" type="Sprite2D" parent="." unique_id=1818283055]
+position = Vector2(732.9999, 562)
+scale = Vector2(3.078125, 2.3333335)
+texture = ExtResource("1_epypp")
+
+[node name="Button" type="Button" parent="ButtonBean3" unique_id=1397725893]
+anchors_preset = -1
+anchor_left = -0.09
+anchor_top = -0.040000003
+anchor_right = 1.0480001
+anchor_bottom = 1.0660001
+offset_left = -19.74254
+offset_top = -15.034288
+offset_right = -37.482628
+offset_bottom = -23.87869
+script = ExtResource("8_x0ka3")
+metadata/_edit_use_anchors_ = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="ButtonBean3/Button" unique_id=681345275]
+position = Vector2(59.134594, -67.332596)
+stream = ExtResource("6_rj586")
+
+[node name="ZonaDeteccion" type="Area2D" parent="ButtonBean3" unique_id=567119111]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ButtonBean3/ZonaDeteccion" unique_id=1539953598]
+position = Vector2(-0.32485962, 0)
+scale = Vector2(1.0000005, 1.0000002)
+shape = SubResource("RectangleShape2D_4e15o")
+
+[node name="carril1" type="ColorRect" parent="." unique_id=1129334226]
+z_index = -6
+offset_left = 128.0
+offset_top = 10.0
+offset_right = 306.0
+offset_bottom = 644.0
+color = Color(0, 0, 0, 1)
+
+[node name="carril2" type="ColorRect" parent="." unique_id=1923519632]
+z_index = -1
+offset_left = 370.0
+offset_top = -7.0
+offset_right = 585.0
+offset_bottom = 645.0
+color = Color(0, 0, 0, 1)
+
+[node name="carril3" type="ColorRect" parent="." unique_id=265601192]
+z_index = -1
+offset_left = 640.0
+offset_top = -1.0
+offset_right = 831.0
+offset_bottom = 646.0
+color = Color(0, 0, 0, 1)
+
+[node name="carril4" type="ColorRect" parent="." unique_id=1078519780]
+z_index = -1
+offset_left = 921.0
+offset_top = 6.0
+offset_right = 1108.0
+offset_bottom = 643.0
+color = Color(0, 0, 0, 1)
+
+[node name="GeneradorNotas" type="Node2D" parent="." unique_id=1640279286]
+script = ExtResource("10_ir8iy")
+
+[node name="TimerSpawn" type="Timer" parent="GeneradorNotas" unique_id=461916283]
